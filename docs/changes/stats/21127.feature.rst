@@ -1,0 +1,3 @@
+Declared free-threading (PEP 703) compatibility for the compiled extensions
+in ``astropy.stats`` (``_stats`` and ``_fast_sigma_clip``) so that importing
+``astropy.stats`` on free-threaded Python builds does not re-enable the GIL.
